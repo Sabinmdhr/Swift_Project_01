@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodWagon</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="html" href="/components/navbar.html">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+    <!-- -------------------------------navbar-----------------/ -->
+
+    <nav>
+      <a href="/">
+        <img src="/images/Logo.png" alt="">
+      </a>
+      <div class="address">
+        <span class="deliver">Deliver To:</span>
+       <img src="/images/map-marker-alt.png" alt="">
+       <span>Current Location <b>Mohammadpur Bus Stand, Dhaka</b></span>
+      </div>
+        <div class="search_Login">
+          <img src="/images/Search.png" alt="">
+          <input type="text" placeholder="Search for food">
+          <button class="loginBtn">Login</button>
+        </div>
+    </nav>
+    <!-- -----------------------------------header----->
+    <div class="header">
+        <div class="title_OrderCard">
+          <div class="titleCard">
+                <span class="title">Are you starving?</span>
+                <span class="desc">Within a few clicks, find meals that are accessible near you</span>
+          </div>
+          <div class="orderCard">
+            <div class="top">
+              <div class="tab1">
+                <button>
+                <img src="/images/deliveryIcon.png" alt="">Delivery
+                </button>
+              </div>
+              <div class="tab2">
+                <button>
+                  <img src="/images/pickupIcon.png" alt="">
+                  Pickup
+                  </button>
+                  </div>
+            </div>
+            <div class="bottom">
+              <form action="" class="form" >
+                <div class="inputField">
+                  <img src="/images/locationIcon.png" alt="">
+                  <input type="text" placeholder="Enter Your Address">
+                </div>
+                <button>
+                  <img src="/images/findIcon.png" alt=""><span>Find Food</span>
+                  </button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <img src="/images/header_Image.png" alt="" class="headerImage">
+    </div>
+      <div class="wrapper">
+    <div class="flashDeals">
+            <div class="flashDealCards">
+                <div class="flashCard">
+                  <div class="foodPhoto">
+                    <img src="/images/flashPhoto1.png" alt="">
+                    <div class="discount">
+                      <img src="/images/Discount.png" alt="" >
+                    </div>
+                  </div>
+                  <div class="text_Badge">
+                    <span class="foodName">Burger</span>
+                    <span class="badge">6 days remainig</span>
+                  </div>
+                </div>
+               <div class="flashCard">
+                  <div class="foodPhoto">
+                    <img src="/images/flashPhoto2.png" alt="">
+                    <div class="discount">
+                      <img src="/images/Discount.png" alt="">
+                    </div>
+                  </div>
+                  <div class="text_Badge">
+                    <span class="foodName">Burger</span>
+                    <span class="badge">6 days remainig</span>
+                  </div>
+                </div><div class="flashCard">
+                  <div class="foodPhoto">
+                    <img src="/images/flashPhoto3.png" alt="">
+                    <div class="discount">
+                      <img src="/images/Discount.png" alt="">
+                    </div>
+                  </div>
+                  <div class="text_Badge">
+                    <span class="foodName">Burger</span>
+                    <span class="badge">7 days remainig</span>
+                  </div>
+                </div><div class="flashCard">
+                  <div class="foodPhoto">
+                    <img src="/images/flashPhoto4.png" alt="">
+                    <div class="discount">
+                      <img src="/images/Discount.png" alt="">
+                    </div>
+                  </div>
+                  <div class="text_Badge">
+                    <span class="foodName">Greys Vage</span>
+                    <span class="badge">7 days remainig</span>
+                  </div>
+                </div>
+        </div>
+    </div>
+    </div>
+
+    <div class="howItWorks">
+        <span class="title">How Does It Works</span>
+        <div class="wrapper">
+        <div class="features">
+              <div class="featureCard">
+                  <div class="icon">
+                    <img src="/images/menu1.png" alt="">
+                  </div>
+                  <div class="featureText">
+                    <span class="featureTitle">Select location</span>
+                    <p class="featureDescription">Choose the location where your food will be delivered.</p>
+                  </div>
+              </div>
+                 <div class="featureCard">
+                  <div class="icon">
+                    <img src="/images/menu 2.png" alt="">
+                  </div>
+                  <div class="featureText">
+                    <span class="featureTitle">Choose Order</span>
+                    <p class="featureDescription">Check over hundreds of menus to pick your favorite food</p>
+                  </div>
+              </div>
+                   <div class="featureCard">
+                  <div class="icon">
+                    <img src="/images/menu3.png" alt="">
+                  </div>
+                  <div class="featureText">
+                    <span class="featureTitle">Pay advanced</span>
+                    <p class="featureDescription">It's quick, safe, and simple. Select several methods of payment </p>
+                  </div>
+              </div>
+                   <div class="featureCard">
+                  <div class="icon">
+                    <img src="/images/menu4.png" alt="">
+                  </div>
+                  <div class="featureText">
+                    <span class="featureTitle">Enjoy meals</span>
+                    <p class="featureDescription">Food is made and delivered directly to your home.</p>
+                  </div>
+              </div>
+
+
+        </div>
+        </div>
+    </div>
+
+     <!-- --------------------Featured Restirants------------ -->
+
+              <div class="wrapper">
+                <div class="featureResturants">
+                <div class="title">
+                  <span>Featured Resturants</span>
+                </div>
+                <div class="resturantCards">
+                 <div class="topRest">
+                  <div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant2.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon1.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Food World</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div>
+                 <div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant2.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon2.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Pizzahub</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div>
+                  <div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant3.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon3.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Donuts hut</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div>
+                  <div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant4.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon4.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Donuts hut</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div>
+
+                </div>
+              <div class="bottomRest">
+                  <div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant5.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon5.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Ruby Tuesday</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div>
+                 <div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant6.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon6.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Kuakata Fried Chicken</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div><div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant7.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon7.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Red Square</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div><div class="resturantCard">
+                           <div class="resturantPhoto">
+                          <img src="/images/resturant8.png" alt="">
+                          <div class="badge">
+                              <div class="discount">
+                                <img src="/images/tagIcon.png" alt="" class="discountIcon"  >
+                                <span class="discountPercent">20% Off</span>
+                              </div>
+                                    <div class="timeDuration">
+                                      <img src="/images/clock.png" alt="">
+                                      <span class="timeSpeed">Fast</span>
+                                    </div>
+                          </div>
+                        </div>
+                        <div class="resturantDetails">
+                          <div class="resturantName">
+                              <img src="/images/restNameIcon8.png"alt="">
+                              <div class="nameReview">
+                                <div class="name">Taco Bell</div>
+                                <div class="review">
+                                  <img src="/images/Review.png" alt="">
+                                </div>
+                              </div>
+                          </div>
+                          <div class="resturantOpentime">
+                              Opens Today
+                          </div>
+                        </div>
+                  </div>
+
+                </div>
+
+                </div>
+                <button>View All</button>
+                </div>
+              </div>
+              <!-- -----------------------------search by food---------------- -->
+
+              <div class="searchByFood">
+                <div class="wrapper">
+                  <div class="searchHeader">
+                    <span class="searchTitle">Search by food</span>
+                    <button>See All</button>
+                  </div>
+                  <div class="foodCategories">
+                    <div class="foodTypeCard">
+                      <img src="/images/search1.png" alt="">
+                        <span class="foodTitle">Pizza</span>
+                    </div>
+                      <div class="foodTypeCard">
+                      <img src="/images/search2.png" alt="">
+                        <span class="foodTitle">Burger</span>
+                    </div> <div class="foodTypeCard">
+                      <img src="/images/search3.png" alt="">
+                        <span class="foodTitle">Noodles</span>
+                    </div> <div class="foodTypeCard">
+                      <img src="/images/search4.png" alt="">
+                        <span class="foodTitle">Sub-Sandwich</span>
+                    </div> <div class="foodTypeCard">
+                      <img src="/images/search5.png" alt="">
+                        <span class="foodTitle">Chowmien</span>
+                    </div> <div class="foodTypeCard">
+                      <img src="/images/search6.png" alt="">
+                        <span class="foodTitle">Steak</span>
+                    </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+
+              <!-- ----------------------------------------------details------------------ -->
+              <div class="wrapper">
+                <div class="details">
+                      <div class="detailCard">
+                          <div class="detailText">
+                              <div class="detailTitle">
+                                  <span class="black"> Best Deals <span class="yellow">Crispy Sandwiches</span> </span>
+                                <p>
+                                   Enjoy the large size of sandwiches. Complete
+                                    perfect slice of sandwiches.
+                                </p>
+                              </div>
+                              <button class="proceedButton">Proceed to order   ></button>
+                          </div>
+                          <div class="detailPhoto">
+                              <img src="/images/detailPhoto1.jpg" alt="">
+                          </div>
+                      </div>
+                         <div class="detailCard">
+                          <div class="detailPhoto">
+                              <img src="/images/detailPhoto2.png" alt="">
+                          </div>
+                          <div class="detailText">
+                              <div class="detailTitle">
+                                  <span class="black"> Celebrate parties with  <span class="yellow">Fried Chicken</span> </span>
+                                <p>
+Get the best fried chicken smeared with a lip smacking lemon chili flavor. Check out
+best deals for fried chicken.                                </p>
+                              </div>
+                              <button class="proceedButton">Proceed to order   ></button>
+                          </div>
+
+                      </div>   <div class="detailCard">
+                          <div class="detailText">
+                              <div class="detailTitle">
+                                  <span class="black"> Wanna eat hot & Spicy <span class="yellow">Pizza</span> </span>
+                                <p>
+Pair up with a friend and enjoy the
+hot and crispy pizza pops. Try it
+with the best deals.                                </p>
+                              </div>
+                              <button class="proceedButton">Proceed to order   ></button>
+                          </div>
+                          <div class="detailPhoto">
+                              <img src="/images/detailPhoto3.png" alt="">
+                          </div>
+                      </div>
+                </div>
+              </div>
+
+              <!-- -------------------------------CTA + Footer--------------- -->
+
+          <div class="ctaa">
+              <div class="textButton">
+                <p>Are you reaady to order best deals?</p>
+                <button class="proceedButton ctaButton">
+                  Proceed to Order >
+                </button>
+              </div>
+          </div>
+          <!-- ----------------------footer----------------------- -->
+          <div class="footer">
+            <div class="wrapper">
+            <div class="menuSubRight">
+                <div class="menuSub">
+                   <div class="menu">
+                          <div class="menuItems">
+                            <div class="menuTitle">Company </div>
+                              <div class="menuLists">
+                                    <ul>
+                                      <li>About Us</li>
+                                      <li>Teams</li>
+                                      <li>Careers</li>
+                                      <li>Blogs</li>
+                                    </ul>
+                              </div>
+                            </div>
+                          <div class="menuItems">
+                            <div class="menuTitle">Contact </div>
+                              <div class="menuLists">
+                                    <ul>
+                                      <li>Help & Support</li>
+                                      <li>Partner With Us</li>
+                                      <li>Ride With Us</li>
+                                    </ul>
+                              </div>
+                            </div><div class="menuItems">
+                            <div class="menuTitle">Legal </div>
+                              <div class="menuLists">
+                                    <ul>
+                                      <li>Terms & Conditions</li>
+                                      <li>Refund & Canccellation</li>
+                                      <li>Privacy Policy</li>
+                                      <li>Cookie Policy</li>
+                                    </ul>
+                              </div>
+                            </div>
+                   </div>
+                   <div class="sub">
+                    <div class="follow">
+                      <div class="followTitle">Follow US</div>
+                      <div class="followIcons">
+                        <img src="/images/insta.png" alt="" width="18px" height="18px" class="img">
+                        <img src="/images/facebook.png" alt="" width="18px" height="18px">
+                        <img src="/images/twitter.png" alt="" width="18px" height="18px">
+                      </div>
+                    </div>
+                    <div class="subcription">
+                      <div class="subTitle">Receive exclusive offers in your mailbox</div>
+                      <div class="subInput">
+                        <form action="" class="form">
+                         <div class="inputField">
+                          <img src="/images/envelope.png" alt="">
+                          <input type="email" placeholder="Enter Your email">
+                          </div>
+
+                          <button onsubmit="">Subscribe</button>
+                        </form>
+                      </div>
+                    </div>
+                   </div>
+                </div>
+            </div>
+            <div class="right">
+              <span>All rights Reserved <img src="/images/copyright.png " alt=""> Your Company, 2021</span>
+              <span>Made with  by Themewagon</span>
+            </div>
+            </div>
+          </div>
+
+</body>
+</html>
